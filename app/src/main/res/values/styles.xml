@@ -1,0 +1,12 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+    </style>
+
+    <!-- Outlined Button Style -->
+    <style name="OutlinedButton" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:background">@drawable/outlined_button_background</item>
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+</resources>

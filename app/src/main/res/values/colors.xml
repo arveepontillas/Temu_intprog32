@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="orange">#FF6B35</color>
+    <color name="nav_selected">#FF6B35</color>
+    <color name="nav_unselected">#999999</color>
+</resources>

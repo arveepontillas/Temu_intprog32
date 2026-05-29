@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "114541801436",
+    "project_id": "temu-c6b49",
+    "storage_bucket": "temu-c6b49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114541801436:android:8cd08d021f051992f3e919",
+        "android_client_info": {
+          "package_name": "com.example.temu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQ5O-HZAsYcFIESIP10Qve0_xBjoMD0ak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
